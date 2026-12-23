@@ -1,0 +1,60 @@
+MolScope Non-Commercial Use License
+Version 1.0, 23 December 2026
+
+Copyright (c) 2026 MolScope contributors
+
+1. Scope
+
+This license covers the original MolScope desktop application and its
+documentation supplied with this license.
+
+2. Permitted use
+
+The copyright holders grant you a worldwide, non-exclusive, royalty-free
+license to install and run MolScope for non-commercial purposes. You may
+make backup copies and install copies within your institution for users
+working under these terms. Keep this license and the accompanying notices
+with each copy.
+
+Non-commercial use includes personal study, teaching, independent research,
+academic research, peer review and verification of published results. The
+purpose of the work determines whether it qualifies. A salary, a research
+grant or publication in a journal that charges fees is compatible with
+non-commercial use.
+
+3. Research outputs
+
+You may publish and share figures, analyses and other results produced
+under this license, including in journals, theses, books, presentations
+and public repositories. You retain your rights in your data and results.
+Respect any terms that apply to the input data and third-party materials.
+For reproducibility, please cite the MolScope version and the methods and
+datasets you used.
+
+4. Other uses
+
+Commercial use requires prior written permission from the copyright holders.
+Examples include developing a commercial product, performing paid analyses
+for clients and conducting contract research for a company's commercial
+benefit. External redistribution of MolScope, sublicensing and distribution
+of modified versions also require written permission. Share the official
+download link with colleagues. For licensing enquiries, contact the
+maintainers through https://github.com/sKomorebiz/MolScope/issues.
+
+5. Third-party rights
+
+Third-party programs, libraries, models and datasets retain their own
+licenses. The permissions and obligations in those licenses take
+precedence for their respective components. See THIRD-PARTY-NOTICES.md
+and the accompanying license files.
+
+You may replace LGPL-covered libraries with compatible modified versions,
+relink them and reverse engineer the combined application to debug those
+modifications. All rights granted by applicable third-party licenses and
+mandatory law are preserved.
+
+6. Warranty and liability
+
+MolScope is provided as is. To the extent permitted by law, the copyright
+holders disclaim warranties, including merchantability and fitness for a
+particular purpose, and liability for losses arising from use of MolScope.
