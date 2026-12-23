@@ -48,6 +48,8 @@ The Windows search programs and [MMseqs2](https://github.com/soedinglab/MMseqs2/
 
 ## Platform components and example data
 
+**AlphaFold Server examples.** The coordinates and confidence files in the eight `examples/af3_*` folders are subject to the [AlphaFold Server Output Terms of Use](https://alphafoldserver.com/output-terms), including restrictions on commercial use. The AURKA–TPX2 model retains its original notice. In the other seven examples, identifying names and local paths were removed while preserving the coordinates and the order of atoms and tokens. Each folder contains the notice and a record of the data source.
+
 NVIDIA CUDA and cuFFT redistributables are supplied for use by MolScope under the NVIDIA license terms included with the relevant components. This software contains source code provided by NVIDIA Corporation. The device driver supplies OpenCL. LLVM, MinGW-w64, Open MPI and GCC components retain their licenses and applicable runtime exceptions.
 
 Experimental structures come from the [Protein Data Bank](https://www.rcsb.org/). Each experimental example provides source information. The AURKA–TPX2 example credits [DunbrackLab/IPSAE](https://github.com/DunbrackLab/IPSAE). Cite the original depositions, datasets and papers when publishing results.
