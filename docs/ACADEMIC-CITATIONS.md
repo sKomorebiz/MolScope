@@ -1,10 +1,6 @@
-# How to cite MolScope and the methods you use
+# Citing MolScope and its methods
 
-Use the version that produced your results. For the current release, a suggested software citation is
-
-> MolScope contributors (2026). *MolScope* (version 1.0.0) [Computer software]. [GitHub release](https://github.com/sKomorebiz/MolScope/releases/tag/v1.0.0).
-
-The [citation metadata](../CITATION.cff) describes the software release. Also cite the original structures, datasets, rendering software and computational methods you used. For example, cite ColabFold when its service provided alignments for a local prediction.
+Cite the version of [MolScope](../README.md#cite-molscope) used in your study. The [citation file](../CITATION.cff) provides the release metadata. Credit the original data and the methods you used, including services that supplied sequence alignments.
 
 ## Molecular graphics and the example structure
 
@@ -20,7 +16,7 @@ The [citation metadata](../CITATION.cff) describes the software release. Also ci
 - Steinegger, M. & Söding, J. *MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets*. Nature Biotechnology 35, 1026–1028 (2017). [Article](https://doi.org/10.1038/nbt.3988)
 - Abramson, J. et al. *Accurate structure prediction of biomolecular interactions with AlphaFold 3*. Nature 630, 493–500 (2024). [Article](https://doi.org/10.1038/s41586-024-07487-w)
 
-For Windows · ColabFold CUDA (AF2) or Windows·GPU (AF3), record the [colabfold-cuda implementation](https://github.com/sokrypton/colabfold-cuda/tree/1063c96361a3f01bae8139e7cb04099545cca011) and the selected model and weights. For AF3 cross-chain runs, cite the [AF_unmasked cross-chain template method](https://github.com/clami66/AF_unmasked/blob/0bab9d1a67937f67814dcbeee45726ae6b2c19de/AF3_cross_chain_templates.patch) and report the template chains. Cite OpenFold for the Windows AF2 OpenFold workflow. Include the alignment source, database release or search date, seed, recycles and template settings. Identify the source of imported structures.
+For each prediction, report the model, weights, alignment source, database version or search date, seed, recycles and template settings. On Windows, cite the [colabfold-cuda](https://github.com/sokrypton/colabfold-cuda/tree/1063c96361a3f01bae8139e7cb04099545cca011) implementation for ColabFold CUDA (AF2) and Windows GPU (AF3). Cite OpenFold when using the AF2 OpenFold backend. For AF3 cross-chain templates, cite [AF_unmasked](https://github.com/clami66/AF_unmasked/blob/0bab9d1a67937f67814dcbeee45726ae6b2c19de/AF3_cross_chain_templates.patch) and report the template chains.
 
 ## Molecular docking
 
@@ -36,15 +32,13 @@ Cite the applicable AutoDock4 and AutoDock-GPU papers for AutoDock-GPU runs. For
 
 ## Molecular dynamics
 
-Identify the engine, version, force field, preparation software, integration settings and trajectory selection. Cite the methods specific to the analysis. The [GROMACS reference manual](https://manual.gromacs.org/current/reference-manual/references.html) and [MDAnalysis citation guidance](https://www.mdanalysis.org/pages/citations/) give the relevant references.
+Identify the engine, version, force field, preparation software, integration settings and trajectory selection. The [GROMACS reference manual](https://manual.gromacs.org/current/reference-manual/references.html) and [MDAnalysis citation guidance](https://www.mdanalysis.org/pages/citations/) give the relevant references.
 
-## Molecular dynamics figure methods
-
-The workbench draws new figures from the user's numeric tables. The reference implementations and their scientific definitions can be inspected with the original articles.
+### Trajectory plots
 
 - Kretsch et al., Nature (2025). Time-resolved structural deviations and nucleotide-specific fluctuation profiles. [Paper](https://doi.org/10.1038/s41586-025-08855-w) · [Author notebooks and data](https://github.com/DasLab/Water-CryoEM-ribozyme/tree/d470420b9dfa178876493c4e282611fecf86db1e/analysis)
 - Tesei et al., Nature (2024). Radius-of-gyration distributions. [Paper](https://doi.org/10.1038/s41586-023-07004-5) · [Figure 1b notebook](https://github.com/KULL-Centre/_2023_Tesei_IDRome/blob/b31c09d59f7bc9d1fe97838af9c87d9d39e92d32/seq_conf_prop.ipynb)
-- Lewis et al., Science (2025). Common-coordinate distributions and relative conformational free energy. The paper uses time-lagged independent components. MolScope uses the common PCA specified in the study. [Paper](https://doi.org/10.1126/science.adv9817) · [Author plotting functions](https://github.com/microsoft/bioemu-benchmarks/blob/63edbfa2ee5f489d66a4bece96f242a1d28e567d/bioemu_benchmarks/eval/md_emulation/plot.py)
+- Lewis et al., Science (2025). Common-coordinate distributions and relative conformational free energy. Lewis et al. used time-lagged independent components. MolScope projects trajectories onto a shared set of principal components. [Paper](https://doi.org/10.1126/science.adv9817) · [Author plotting functions](https://github.com/microsoft/bioemu-benchmarks/blob/63edbfa2ee5f489d66a4bece96f242a1d28e567d/bioemu_benchmarks/eval/md_emulation/plot.py)
 - Akkermans et al., Cell (2022). Hydrogen-bond persistence at an interface. MolScope reports frame occupancy of distinct residue pairs using the thresholds recorded in the analysis. [Paper](https://doi.org/10.1016/j.cell.2022.09.025) · [Referenced method notebook](https://github.com/MChavent/Hbond-analysis/blob/25930ee1d64c1783f399cff530c5f3b3bd6e49b4/H-bond_analysis.ipynb)
 - Hu et al., Nature Communications (2025). Protein–DNA heavy-atom contacts and site-resolved dynamics. The article counts atom pairs within 4 Å. The MolScope occupancy heatmap counts each residue–nucleotide pair once per frame. [Figure 5](https://www.nature.com/articles/s41467-025-67425-w/figures/5) · [Trajectories and notebooks](https://doi.org/10.5281/zenodo.15234989)
-- Armeev et al., Nature Communications (2021). Sequence profiles of stable protein–DNA contacts and DNA-end time courses. The workbench uses the saved residue-pair occupancy, preserves individual chains and exposes the occupancy threshold. [Paper](https://doi.org/10.1038/s41467-021-22636-9) · [Author plotting notebook](https://github.com/intbio/Armeev_et_al_2021/blob/a9763a6087cc6bb879017502440992639af9413b/analysis_scripts_examples/trajectory_analysis.ipynb) · [Plot data](https://github.com/intbio/Armeev_et_al_2021/tree/a9763a6087cc6bb879017502440992639af9413b/dat)
+- Armeev et al., Nature Communications (2021). Sequence profiles of stable protein–DNA contacts and DNA-end time courses. MolScope plots residue-pair occupancy by chain at the selected threshold. [Paper](https://doi.org/10.1038/s41467-021-22636-9) · [Author plotting notebook](https://github.com/intbio/Armeev_et_al_2021/blob/a9763a6087cc6bb879017502440992639af9413b/analysis_scripts_examples/trajectory_analysis.ipynb) · [Plot data](https://github.com/intbio/Armeev_et_al_2021/tree/a9763a6087cc6bb879017502440992639af9413b/dat)

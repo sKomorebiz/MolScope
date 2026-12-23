@@ -2,11 +2,11 @@
 
 [Windows releases](https://github.com/sKomorebiz/MolScope/releases) · [Method references](docs/ACADEMIC-CITATIONS.md)
 
-The [MolScope Non-Commercial Use License](LICENSE) covers the original workbench and documentation. Individual software components, structures, model parameters and external services retain their own terms. The installed `licenses` directory and the notices alongside each engine contain the applicable license texts.
+The [MolScope license](LICENSE) covers the workbench and its documentation. Third-party software, structures, model parameters and services retain their own terms. License texts are installed in `licenses` and alongside each engine.
 
 ## Source downloads for 1.0.0
 
-For normal use, choose the [Windows x64 installer](https://github.com/sKomorebiz/MolScope/releases/download/v1.0.0/MolScope-1.0.0-Windows-x64-Setup.exe). For third-party development, choose the matching archives below. Start with `BUILD.md` or `README.md` inside the archive. GitHub's automatic source snapshots contain the distribution repository.
+Install MolScope with the [Windows x64 installer](https://github.com/sKomorebiz/MolScope/releases/download/v1.0.0/MolScope-1.0.0-Windows-x64-Setup.exe). For third-party source and build instructions, open `BUILD.md` or `README.md` in the relevant archive.
 
 | Download | Contents |
 | --- | --- |
@@ -20,17 +20,17 @@ For normal use, choose the [Windows x64 installer](https://github.com/sKomorebiz
 
 ## Rendering and the desktop runtime
 
-**Open-Source PyMOL 3.1.0.** Copyright Schrödinger, LLC. PyMOL is a trademark of Schrödinger, LLC. MolScope is an independently developed desktop workbench. The archive includes the [upstream PyMOL source](https://github.com/schrodinger/pymol-open-source/tree/v3.1.0). The installed `runtime-config` records describe the local rendering and Windows changes. See `licenses/runtime/pymol-open-source/LICENSE.txt`.
+**Open-Source PyMOL 3.1.0.** Copyright Schrödinger, LLC. PyMOL is a trademark of Schrödinger, LLC. The structural software archive includes the [upstream PyMOL source](https://github.com/schrodinger/pymol-open-source/tree/v3.1.0). The installed `runtime-config` records describe the local rendering and Windows changes. See `licenses/runtime/pymol-open-source/LICENSE.txt`.
 
 **Qt 6 and PySide6.** The workbench loads Qt and PySide as shared libraries under the applicable LGPL terms. See `licenses/runtime/qt6-main/LICENSES`, `licenses/runtime/pyside6/LICENSES` and `licenses/runtime/GPL-3.0.txt` for the license texts. Individual modules carry their own notices. Users may replace LGPL libraries with compatible modified versions and reverse engineer the application to debug those modifications as permitted by the applicable license. For replacement instructions, see the runtime archive and [Qt's LGPL guidance](https://www.qt.io/development/open-source-lgpl-obligations).
 
-**Other dependencies.** Python, NumPy, SciPy, Biotite, Biotraj, Gemmi, RDKit, Meeko, graphics and text libraries retain their own licenses. See `licenses/runtime`, `licenses/docking-python` and `runtime-config/package-manifest.csv`. The development manifest also identifies build-time packages.
+**Other dependencies.** Python, NumPy, SciPy, Biotite, Biotraj, Gemmi, RDKit, Meeko, graphics and text libraries retain their own licenses. See `licenses/runtime`, `licenses/docking-python` and `runtime-config/package-manifest.csv`.
 
 ## Molecular docking
 
-- [MEGADOCK](https://github.com/akiyamalab/MEGADOCK) by the Akiyama Laboratory and contributors uses [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Credit the authors and observe the noncommercial restriction. Contact the authors about commercial licensing. The distributed Windows patch and change records describe the adaptations to version 4.1.4.
+- [MEGADOCK](https://github.com/akiyamalab/MEGADOCK) by the Akiyama Laboratory and contributors uses [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Credit the authors and contact them for commercial licensing. The Windows patch and change log document the adaptations to version 4.1.4.
 - [HDOCKlite](https://github.com/huang-laboratory/HDOCKlite) is available separately from its authors. Its academic license covers noncommercial use and specifies citation and redistribution conditions. MolScope provides a Windows compatibility component.
-- MolScope 1.0.0 uses [PocketFFT](https://github.com/mreineck/pocketfft/tree/2b80f5e8f323e5c5f5aa8f4f579265d9c364728d) under the BSD three-clause license for host transforms in MEGADOCK and the Windows HDOCK compatibility component. The supplied notice credits the original authors. MEGADOCK GPU builds use NVIDIA cuFFT on the device.
+- MolScope 1.0.0 uses [PocketFFT](https://github.com/mreineck/pocketfft/tree/2b80f5e8f323e5c5f5aa8f4f579265d9c364728d) under the BSD three-clause license for host transforms in MEGADOCK and the Windows HDOCK compatibility component. MEGADOCK uses NVIDIA cuFFT on the GPU.
 - [AutoDock and AutoGrid](https://autodock.scripps.edu/) and [AutoDock-GPU](https://github.com/forlilab/AutoDock-GPU) retain their GPL terms and the LGPL terms identified for individual files. The source packages include the corresponding Windows build files.
 - [AutoDock Vina](https://github.com/ccsb-scripps/AutoDock-Vina) and [Vina-GPU 2.1](https://github.com/DeltaGroupNJUPT/Vina-GPU-2.1/tree/180272b8a5265d6ed9664178345933cebe2cd349) carry Apache 2.0 notices. See the Vina-GPU change record and patch in the selected component.
 
@@ -42,14 +42,14 @@ The distribution includes [GROMACS](https://www.gromacs.org/), [AmberClassic](ht
 
 ## Structure prediction and search
 
-The prediction components use [AlphaFold 2](https://github.com/google-deepmind/alphafold/tree/v2.3.2), [OpenFold](https://github.com/aqlaboratory/openfold) and [AlphaFold 3](https://github.com/google-deepmind/alphafold3). See the attributions and change records under `engines/alphafold2` and `engines/af3-jax`. Obtain model parameters separately through authorized upstream channels. [AlphaFold 3 parameter terms](https://github.com/google-deepmind/alphafold3/blob/main/WEIGHTS_TERMS_OF_USE.md) apply to the model parameters.
+The prediction components use [AlphaFold 2](https://github.com/google-deepmind/alphafold/tree/v2.3.2), [OpenFold](https://github.com/aqlaboratory/openfold) and [AlphaFold 3](https://github.com/google-deepmind/alphafold3). See the attributions and change records under `engines/alphafold2` and `engines/af3-jax`. Obtain model parameters from the provider under its terms, including the [AlphaFold 3 parameter terms](https://github.com/google-deepmind/alphafold3/blob/main/WEIGHTS_TERMS_OF_USE.md).
 
 The Windows search programs and [MMseqs2](https://github.com/soedinglab/MMseqs2/releases/tag/18-8cc5c) in 1.0.0 use Cygwin 3.6.12-1 and GCC 14.4.0-1 runtime libraries. The sequence search archive includes their source packages and the source for BusyBox 1.36.1-2. See [Cygwin licensing](https://www.cygwin.com/licensing.html). CUDA prediction tools and PuTTY Plink retain their notices in their engine directories.
 
 ## Platform components and example data
 
-**AlphaFold Server examples.** The coordinates and confidence files in the eight `examples/af3_*` folders are subject to the [AlphaFold Server Output Terms of Use](https://alphafoldserver.com/output-terms), including restrictions on commercial use. The AURKA–TPX2 model retains its original notice. In the other seven examples, identifying names and local paths were removed while preserving the coordinates and the order of atoms and tokens. Each folder contains the notice and a record of the data source.
+**AlphaFold Server examples.** The coordinates and confidence files in the eight `examples/af3_*` folders are subject to the [AlphaFold Server Output Terms of Use](https://alphafoldserver.com/output-terms), including restrictions on commercial use. Each folder includes a notice and source record. The AURKA–TPX2 model retains its original notice. The other seven examples omit identifying names and local paths while preserving coordinates and atom and token order.
 
 NVIDIA CUDA and cuFFT redistributables are supplied for use by MolScope under the NVIDIA license terms included with the relevant components. This software contains source code provided by NVIDIA Corporation. The device driver supplies OpenCL. LLVM, MinGW-w64, Open MPI and GCC components retain their licenses and applicable runtime exceptions.
 
-Experimental structures come from the [Protein Data Bank](https://www.rcsb.org/). Each experimental example provides source information. The AURKA–TPX2 example credits [DunbrackLab/IPSAE](https://github.com/DunbrackLab/IPSAE). Cite the original depositions, datasets and papers when publishing results.
+Experimental structures come from the [Protein Data Bank](https://www.rcsb.org/). The AURKA–TPX2 example credits [DunbrackLab/IPSAE](https://github.com/DunbrackLab/IPSAE). Cite the original depositions, datasets and papers when publishing results.
